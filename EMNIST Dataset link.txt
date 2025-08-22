@@ -1,0 +1,3 @@
+The Dataset is big like 6 GB and because of that i worked on the dataset on kaggel and worked and trained the model on kaggel using theire GPu to fasten the training time.
+Dataset link: 
+https://www.kaggle.com/datasets/crawford/emnist
